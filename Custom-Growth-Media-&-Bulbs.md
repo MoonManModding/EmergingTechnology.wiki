@@ -10,13 +10,13 @@
 
 ### JSON Fields Explained
 ## Custom Media
-
-`[`
-    `{`
-        `"name": "minecraft:glowstone",`
-        `"growthModifier": "5",`
-        `"waterUsage": "1",`
-        `"boostModifier": "0",`
-        `"plants": []`
-    `}`
-`]`
+`function test()`
+[
+    {
+        "name": "minecraft:glowstone",
+        "growthModifier": "5",
+        "waterUsage": "1",
+        "boostModifier": "0",
+        "plants": []
+    }
+]
