@@ -1,5 +1,4 @@
-### Adding Custom Growth Media and Bulbs to Emerging Technology
-
+## Adding Custom Growth Media and Bulbs to Emerging Technology
 ### Steps
 1. Ensure you have least version **1.1.8** of Emerging Technology
 2. Navigate to **.minecraft/config/emergingtechnology** folder
@@ -8,11 +7,11 @@
 5. Do the same for the [custom media](https://github.com/MoonManModding/EmergingTechnology/blob/master/custom-media.json) file
 6. Play Minecraft.
 
-### JSON Fields Explained
-## Custom Media
+## JSON Fields Explained
+### Custom Media
 
-* "name" - The registry name of the item or block you wish to use as a medium. This can be from Minecraft itself (minecraft:glowstone) or other mods (galacticraft:meteoric_iron_ore)
-* "growthModifier" - Every 10 ticks or so, the grow bed will roll a random number between 0 and 100. If this number is below the growthModifier value, the plant is forced to grow.
-* "waterUsage" - How much water this medium consumes from the grow bed every ~10 ticks
-* "boostModifier" - If you have specific plants set in the "plants" array, this modifier will be added to the growthModifier when rolling. E.g. if your growthModifier is 10 and your boostModifier is 6, the chance of a roll is roughly 16%.
-* "plants" - A comma-seperated list of plants which the above boostModifier applies to. Only plants in this list will receive the benefits of the boostModifier.
+* **name** - The registry name of the item or block you wish to use as a medium. This can be from Minecraft itself (minecraft:glowstone) or other mods (galacticraft:meteoric_iron_ore)
+* **growthModifier **- Every 10 ticks or so, the grow bed will roll a random number between 0 and 100. If this number is below the growthModifier value, the plant is forced to grow.
+* **waterUsage **- How much water this medium consumes from the grow bed every ~10 ticks
+* **boostModifier **- If you have specific plants set in the "plants" array, this modifier will be added to the growthModifier when rolling. E.g. if your growthModifier is 10 and your boostModifier is 6, the chance of a roll is roughly 16%.
+* **plants **- A comma-seperated list of plants which the above boostModifier applies to. Only plants in this list will receive the benefits of the boostModifier.
