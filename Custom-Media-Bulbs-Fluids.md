@@ -4,7 +4,7 @@
 2. Navigate to **.minecraft/config/emergingtechnology** folder
 3. Create 2 new files, **custom-bulbs.json** and **custom-media.json**
 4. In **custom-bulbs.json**, copy the information from the custom bulbs [example file](https://github.com/MoonManModding/EmergingTechnology/blob/master/custom-bulbs.json) and edit to include your new bulb
-5. Do the same for the [custom media](https://github.com/MoonManModding/EmergingTechnology/blob/master/custom-media.json) file
+5. Do the same for the [custom media](https://github.com/MoonManModding/EmergingTechnology/blob/master/custom-media.json) file and [custom fluid](https://github.com/MoonManModding/EmergingTechnology/blob/master/custom-fluids.json) file
 6. Play Minecraft.
 
 ## JSON Fields Explained
@@ -19,3 +19,9 @@
 ### Custom Bulbs
 * **color** - The color of the bulb. Can be set to 0 (white), 1 (red), 2 (green), 3 (blue) and 4 (purple).
 All other fields are the same as the custom growth media above, except the **waterUsage** is replaced with **energyUsage**.
+
+### Custom Fluids
+* **name** - The name of the fluid. For example "nitrogen", "hydrogen".
+* **growthModifier** - Same as for media & bulbs
+* **boostModifier** - Same as for media & bulbs
+* **plants** - Same as for media & bulbs
