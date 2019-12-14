@@ -6,4 +6,4 @@ The **Shredder** will shred **sugar cane** or **potatoes** to produce **Shredded
 
 2. Now construct yourself a [**Processor**](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Machines#processor)
 
-The **Processor** will process **Shredded Plants** or **Shredded Plastic** into a **Block of Plastic**, which can be used to create various basic [plastic components](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Plastic-Components) used in the recipes of all Emerging Technology machines.
+The **Processor** will process **Shredded Plants** or **Shredded Plastic** into a **Block of Plastic**, which can be used to create various basic [plastic components](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Plastic-Components) used in the recipes of all Emerging Technology machines. A **Shredder** placed on top of a **Processor** will automatically output items into the **Processor*
