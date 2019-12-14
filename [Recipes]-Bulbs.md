@@ -3,6 +3,7 @@
 * 2 x Glass
 * 2 x Iron Bars
 * 1 x Redstone
+
 ![](https://raw.githubusercontent.com/MoonManModding/EmergingTechnology/master/images/RedBulbRecipe.png)
 
 ### Green Bulb
