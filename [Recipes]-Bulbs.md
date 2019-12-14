@@ -7,10 +7,25 @@
 ![](https://raw.githubusercontent.com/MoonManModding/EmergingTechnology/master/images/RedBulbRecipe.png)
 
 ### Green Bulb
+* 4 x Plastic Plates
+* 2 x Glass
+* 2 x Iron Bars
+* 1 x Emerald
+
 ![](https://raw.githubusercontent.com/MoonManModding/EmergingTechnology/master/images/GreenBulbRecipe.png)
 
 ### Blue Bulb
+* 4 x Plastic Plates
+* 2 x Glass
+* 2 x Iron Bars
+* 1 x Lapis Lazuli
+
 ![](https://raw.githubusercontent.com/MoonManModding/EmergingTechnology/master/images/BlueBulbRecipe.png)
 
 ### UV Bulb
+* 4 x Plastic Plates
+* 2 x Glass
+* 2 x Gold Bars
+* 1 x Diamond
+
 ![](https://raw.githubusercontent.com/MoonManModding/EmergingTechnology/master/images/UVBulbRecipe.png)
