@@ -8,4 +8,4 @@
 ![](https://raw.githubusercontent.com/MoonManModding/EmergingTechnology/master/images/BlueBulbRecipe.png)
 
 ### UV Bulb
-![](https://raw.githubusercontent.com/MoonManModding/EmergingTechnology/master/images/BlueBulbRecipe.png)
+![](https://raw.githubusercontent.com/MoonManModding/EmergingTechnology/master/images/UVBulbRecipe.png)
