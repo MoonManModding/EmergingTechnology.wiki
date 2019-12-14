@@ -1,3 +1,3 @@
-# Welcome to the EmergingTechnology wiki!
+# Emerging Technology Wiki - Home
 
-## Please use the navigation on the right for recipes and guides
+### Please use the navigation on the right for recipes and guides
