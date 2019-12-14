@@ -9,3 +9,5 @@ The **Shredder** will shred **sugar cane** or **potatoes** to produce **Shredded
 The **Processor** will process **Shredded Plants** or **Shredded Plastic** into a **Block of Plastic**, which can be used to create various basic [plastic components](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Plastic-Components) used in the recipes of all Emerging Technology machines. 
 
 Note: A **Shredder** placed on top of a **Processor** will automatically output items into the **Processor**
+
+3. Now that you have a sustainable source of plastic, you can move on to [**Hydroponics**](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BGuide%5D-Hydroponics)
