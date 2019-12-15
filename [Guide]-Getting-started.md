@@ -2,7 +2,7 @@
 
 1. Start by building a [**Shredder**](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Machines#shredder)
 
-The **Shredder** will shred **sugar cane** or **potatoes** to produce **Shredded Plants**. Alternatively, you can also shred **any plastic items** from this or other mods to product **Shredded Plastic**. The **Shredder** requires energy to function.
+The **Shredder** will shred **sugar cane** to produce **Shredded Plants**. Alternatively, you can also shred **any plastic items** from this or other mods to product **Shredded Plastic**. The **Shredder** requires energy to function.
 
 2. Now construct yourself a [**Processor**](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Machines#processor)
 
