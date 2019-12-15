@@ -1,5 +1,7 @@
 ### Getting started (Work in progress!)
 
+All recipes in Emerging Technology require plastic. If you have a source of plastic blocks and rods from another mod, you could skip these steps and start with [**Hydroponics**](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BGuide%5D-Hydroponics)
+
 1. Start by building a [**Shredder**](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Machines#shredder)
 
 The **Shredder** will shred **sugar cane** to produce **Shredded Plants**. Alternatively, you can also shred **any plastic items** from this or other mods to product **Shredded Plastic**. The **Shredder** requires energy to function.
