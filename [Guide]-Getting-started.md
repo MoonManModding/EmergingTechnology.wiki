@@ -1,6 +1,6 @@
 ### Getting started (Work in progress!)
 
-All recipes in Emerging Technology require plastic. If you have a source of plastic blocks and rods from another mod, you could skip these steps and start with [**Hydroponics**](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BGuide%5D-Hydroponics)
+All recipes in Emerging Technology require plastic. If you have a source of plastic blocks and rods from another mod, you could skip these steps and start with [**Hydroponics**](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BGuide%5D-Hydroponics). Otherwise you'll need 2 machines to start producing plastic.
 
 1. Start by building a [**Shredder**](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Machines#shredder)
 
