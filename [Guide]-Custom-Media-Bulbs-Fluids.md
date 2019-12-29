@@ -3,8 +3,8 @@
 1. Ensure you have least version **1.1.8** of Emerging Technology
 2. Navigate to **.minecraft/config/emergingtechnology** folder
 3. Create 3 new files, **custom-bulbs.json**, **custom-media.json** and **custom-fluids.json**
-4. In **custom-bulbs.json**, copy the information from the custom bulbs [example file](https://github.com/MoonManModding/EmergingTechnology/blob/master/custom-bulbs.json) and edit to include your new bulb
-5. Do the same for the [custom media](https://github.com/MoonManModding/EmergingTechnology/blob/master/custom-media.json) file and [custom fluid](https://github.com/MoonManModding/EmergingTechnology/blob/master/custom-fluids.json) file
+4. In **custom-bulbs.json**, copy the information from the custom bulbs [example file](https://github.com/MoonManModding/EmergingTechnology/blob/master/examples/custom-bulbs.json) and edit to include your new bulb
+5. Do the same for the [custom media](https://github.com/MoonManModding/EmergingTechnology/blob/master/examples/custom-media.json) file and [custom fluid](https://github.com/MoonManModding/EmergingTechnology/blob/master/examples/custom-fluids.json) file
 6. Play Minecraft.
 
 ## JSON Fields Explained
