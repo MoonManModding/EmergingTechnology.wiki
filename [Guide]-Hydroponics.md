@@ -6,5 +6,5 @@ The main block in the Hydroponics module is the **Grow Bed**. You can additional
 
 2. Place some **Growth Media** in the Grow Bed. The basic media are Sand, Dirt, Gravel and Clay, although you can add custom media if those are not enough. The inventory slot in the Grow Bed will take one block of medium, and each type of medium provides a growth boost to the plant on top of the bed (these can be edited in the config)
 
-3. Now why not build a **Grow Light**? Place the light above your crop and give it power to get a simple light source. Next, make some **Bulbs** to place in the light. These work in the same way as the growth media for the grow beds, providing boosts depending on the bulb colour/crop type.
+3. Next, the **Grow Light** 💡 Place the light above your crop and give it power to get a simple light source. Next, make some **Bulbs** to place in the light. These work in the same way as the growth media for the grow beds, providing boosts depending on the bulb colour/crop type.
 
