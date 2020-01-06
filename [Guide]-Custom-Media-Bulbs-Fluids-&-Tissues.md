@@ -25,3 +25,12 @@ All other fields are the same as the custom growth media above, except the **wat
 * **growthModifier** - Same as for media & bulbs
 * **boostModifier** - Same as for media & bulbs
 * **plants** - Same as for media & bulbs
+
+### Custom Tissues
+[Example](https://github.com/MoonManModding/EmergingTechnology/blob/master/examples/custom-tissues.json)
+* **name** - The display name for the syringe and sample items
+* **entityId** - The id of the entity from Minecraft/other mods
+* **result** - The id of the item produced from this creature in the Tissue Scaffolder
+
+
+
