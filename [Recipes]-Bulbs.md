@@ -1,4 +1,4 @@
-## These recipes are subject to change. It is highly recommended to install a recipe mod, such as JEI, to find recipes!
+### These recipes are subject to change. It is highly recommended to install a recipe mod (such as JEI) to find recipes!
 
 ### Red Bulb
 * 4 x [Plastic Plates](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Plastic-Components#plastic-plate)
