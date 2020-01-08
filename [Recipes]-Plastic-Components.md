@@ -1,3 +1,5 @@
+### These recipes are subject to change. It is highly recommended to install a recipe mod (such as JEI) to find recipes!
+
 ### Basic Machine Case
 * 8 x Quartz
 
