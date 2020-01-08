@@ -1,3 +1,5 @@
+### These recipes are subject to change. It is highly recommended to install a recipe mod (such as JEI) to find recipes!
+
 ### Shredder
 * 1 x [Basic Machine Case](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BRecipes%5D-Plastic-Components#basic-machine-case)
 * 3 x Iron Bars
