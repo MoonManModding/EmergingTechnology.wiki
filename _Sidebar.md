@@ -2,6 +2,8 @@
 
 1. Overview
 
-2. Machines
+2. Getting Started
 
-3. Recipes
+4. Machines
+
+5. Recipes
