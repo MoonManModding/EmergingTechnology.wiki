@@ -20,8 +20,8 @@
 * CO2 Scrubber
 * CO2 Diffuser
 * Harvester
-* [Hydroponic Grow Bed](https://github.com/MoonManModding/EmergingTechnology/wiki/Hydroponic)
-* [Hydroponic Grow Light](https://github.com/MoonManModding/EmergingTechnology/wiki/Light)
+* [Hydroponic Grow Bed](https://github.com/MoonManModding/EmergingTechnology/wiki/Hydroponic-Grow-Bed)
+* [Hydroponic Grow Light](https://github.com/MoonManModding/EmergingTechnology/wiki/Hydroponic-Grow-Light)
 
 **Polymers**
 * Shredder
