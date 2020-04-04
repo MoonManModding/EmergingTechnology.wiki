@@ -12,8 +12,29 @@
 ***
 
 ### Machines
-* Hydroponic Grow Bed
+* Processor
+* Battery
+* Aquaponic Port
+* Nutrient Injector
+* Piezoelectric Tile
+* Algorithmic Optimiser
+* Tissue Bioreactor
+* Tissue Scaffolder
+* Water Filler
+* Waste Collector
+* Solar Cooker
+* Wind Generator
+* CO2 Scrubber
+* Algae Bioreactor
+* Harvester
+* Solar Panel
+* Shredder
+* Fabricator
 * Hydroponic Grow Light
+* Aquaponic Controller
+* CO2 Diffuser
+* Biomass Generator
+* Hydroponic Grow Bed
 
 ***
 
