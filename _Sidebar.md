@@ -7,7 +7,7 @@
 ***
 
 ### Getting Started
-* Processing chain
+* [Guide](https://github.com/MoonManModding/EmergingTechnology/wiki/Getting-started)
 
 ***
 
@@ -20,8 +20,8 @@
 * CO2 Scrubber
 * CO2 Diffuser
 * Harvester
-* Hydroponic Grow Light
-* Hydroponic Grow Bed
+* [Hydroponic Grow Bed](https://github.com/MoonManModding/EmergingTechnology/wiki/Hydroponic)
+* [Hydroponic Grow Light](https://github.com/MoonManModding/EmergingTechnology/wiki/Light)
 
 **Polymers**
 * Shredder
