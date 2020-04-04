@@ -2,8 +2,8 @@
 ## Wiki
 
 ### Overview
-* About
-* Mod Interactions
+* [About](https://github.com/MoonManModding/EmergingTechnology/wiki/About)
+* [Mod Interactions](https://github.com/MoonManModding/EmergingTechnology/wiki/Mod-Interactions)
 ***
 
 ### Getting Started
