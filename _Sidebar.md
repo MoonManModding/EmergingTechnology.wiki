@@ -1,7 +1,5 @@
 ## Wiki
 
-***
-
 ### Overview
 * About
 
