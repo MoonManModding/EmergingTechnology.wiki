@@ -13,21 +13,21 @@
 
 ### Machines
 **Hydroponics**
+* Aquaponic Controller
 * Aquaponic Port
 * Nutrient Injector
 * Water Filler
 * CO2 Scrubber
+* CO2 Diffuser
 * Harvester
 * Hydroponic Grow Light
-* Aquaponic Controller
-* CO2 Diffuser
 * Hydroponic Grow Bed
 
 **Polymers**
-* Processor
-* Waste Collector
 * Shredder
+* Processor
 * Fabricator
+* Waste Collector
 
 **Synthetics**
 * Tissue Bioreactor
@@ -35,7 +35,7 @@
 * Solar Cooker
 * Algae Bioreactor
 
-** Electrics**
+**Electrics**
 * Battery
 * Piezoelectric Tile
 * Algorithmic Optimiser
