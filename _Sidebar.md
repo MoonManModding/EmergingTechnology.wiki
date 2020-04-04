@@ -13,13 +13,13 @@
 
 ### Machines
 **Hydroponics**
-* Aquaponic Controller
-* Aquaponic Port
-* Nutrient Injector
-* Water Filler
-* CO2 Scrubber
-* CO2 Diffuser
-* Harvester
+* [Aquaponic Controller](https://github.com/MoonManModding/EmergingTechnology/wiki/Aquaponic-Controller)
+* [Aquaponic Port](https://github.com/MoonManModding/EmergingTechnology/wiki/Aquaponic-Port)
+* [Nutrient Injector](https://github.com/MoonManModding/EmergingTechnology/wiki/Nutrient-Injector)
+* [Water Filler](https://github.com/MoonManModding/EmergingTechnology/wiki/Water-Filler)
+* [CO2 Scrubber](https://github.com/MoonManModding/EmergingTechnology/wiki/CO2-Scrubber)
+* [CO2 Diffuser](https://github.com/MoonManModding/EmergingTechnology/wiki/CO2-Diffuser)
+* [Harvester](https://github.com/MoonManModding/EmergingTechnology/wiki/Harvester)
 * [Hydroponic Grow Bed](https://github.com/MoonManModding/EmergingTechnology/wiki/Hydroponic-Grow-Bed)
 * [Hydroponic Grow Light](https://github.com/MoonManModding/EmergingTechnology/wiki/Hydroponic-Grow-Light)
 
