@@ -1,3 +1,4 @@
+![](https://raw.githubusercontent.com/MoonManModding/EmergingTechnology/master/images/Logo.png)
 ## Wiki
 
 ### Overview
