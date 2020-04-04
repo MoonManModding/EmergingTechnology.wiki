@@ -15,6 +15,8 @@ The growth rate of the plant grown on top of this block is determined by the flu
 ### Quirks
 - Placing a growth medium (e.g. dirt) into the grow bed can provide a growth boost.
 - The north side of this block has a fluid output port which will push fluids to neighbouring grow beds.
+- Right-clicking this block with a growth medium in your hand will insert the growth medium into the inventory
+- Right-clicking this block with a bucket of water will fill it with water.
 
 ### CraftTweaker Recipe
 recipes.addShaped("emergingtechnology:hydroponic", <emergingtechnology:hydroponic>, [[<ore:blockPlastic>, <minecraft:iron_ingot>, <ore:blockPlastic>], [<minecraft:iron_ingot>, <ore:stickPlastic>, <minecraft:iron_ingot>], [<minecraft:iron_ingot>, <emergingtechnology:machinecase>, <minecraft:iron_ingot>]]);
