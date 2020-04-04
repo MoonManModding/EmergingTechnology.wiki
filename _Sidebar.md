@@ -26,7 +26,7 @@
 **Polymers**
 * [Shredder](https://github.com/MoonManModding/EmergingTechnology/wiki/Shredder)
 * [Processor](https://github.com/MoonManModding/EmergingTechnology/wiki/Processor)
-* [Fabricator](https://github.com/MoonManModding/EmergingTechnology/wiki/Shredder)
+* [Fabricator](https://github.com/MoonManModding/EmergingTechnology/wiki/Fabricator)
 * [Waste Collector](https://github.com/MoonManModding/EmergingTechnology/wiki/Waste-Collector)
 
 **Synthetics**
