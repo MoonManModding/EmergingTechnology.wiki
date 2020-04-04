@@ -8,7 +8,7 @@ emergingtechnology:light
 Energy
 
 ### Description
-The Hydroponic Grow Light can be placed above a grow bed (leaving space for the plant to grow) to provide a boost to plant growth.
+The Hydroponic Grow Light can be placed above a grow bed (leaving a 1-block space for the plant to grow) to provide a boost to plant growth.
 
 The growth rate of the plant grown on below this block is determined by the bulb in the light's inventory.
 
