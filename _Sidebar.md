@@ -12,6 +12,7 @@
 ***
 
 ### Machines
+**Hydroponics**
 * Processor
 * Battery
 * Aquaponic Port
