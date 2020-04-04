@@ -1,22 +1,22 @@
-### Wiki
+## Wiki
 
 ***
 
-1. Overview
+### Overview
 * About
 
 ***
 
-2. Getting Started
+### Getting Started
 * Processing chain
 
 ***
 
-4. Machines
+### Machines
 * Hydroponic Grow Bed
 * Hydroponic Grow Light
 
 ***
 
-5. Recipes
+### Recipes
 * All recipes
