@@ -1,0 +1,1 @@
+[Adding Agricraft support](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BGuide%5D-Agricraft-Compatibility)
