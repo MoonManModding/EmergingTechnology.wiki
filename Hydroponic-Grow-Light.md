@@ -17,6 +17,7 @@ The growth rate of the plant grown on below this block is determined by the bulb
 - The north side of this block has an energy output port which will push energy to neighbouring grow lights.
 - Right-clicking this block with a bulb in your hand will insert the bulb into the inventory.
 - The range of the light's effect can be changed in the configuration.
+- You can [add custom bulbs using JSON files.](https://github.com/MoonManModding/EmergingTechnology/wiki/%5BGuide%5D-Custom-Media-Bulbs-Fluids-&-Tissues)
 
 ### CraftTweaker Recipe
 recipes.addShaped("emergingtechnology:light", <emergingtechnology:light>, [[null, null, null], [<ore:blockGlass>, <ore:blockGlass>, <ore:blockGlass>], [<ore:blockPlastic>, <minecraft:iron_ingot>, <ore:blockPlastic>]]);
