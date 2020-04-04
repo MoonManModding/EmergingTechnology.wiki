@@ -1,10 +1,15 @@
-## Hydroponic Grow Bed
-
 ### Name
+Hydroponic Grow Bed
 
 ### Id
+emergingtechnology:hydroponic
 
-### Requirements
+### Resource Requirements
+Water or Nutrient Fluid, Energy (optional)
+
+### Description
+
+### Quirks
 
 ### Recipe
 
