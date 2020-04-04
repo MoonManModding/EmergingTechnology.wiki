@@ -41,12 +41,22 @@
 * Algorithmic Optimiser
 * Wind Generator
 * Solar Panel
+* Solar Glass
 * Biomass Generator
 
 ***
 
 ### Blocks
 * Block of Plastic
+* Block of Clear Plastic
+* Biochar Block
+* Shredded Plant Block
+* Shredded Starch Block
+* Shredded Plastic Block
+* Polluted Sand/Dirt/Gravel
+* Aquaponic Base
+* Aquaponic Frame
+* Aquaponic Glass
 
 ***
 
