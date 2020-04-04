@@ -1,11 +1,11 @@
 ## Hydroponic Grow Bed
 
-## Name
+### Name
 
-## Id
+### Id
 
-## Requirements
+### Requirements
 
-## Recipe
+### Recipe
 
-## Related Machines
+### Related Machines
