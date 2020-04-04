@@ -57,11 +57,37 @@
 * Aquaponic Base
 * Aquaponic Frame
 * Aquaponic Glass
+* Guide Light
+* Ladder
+* Hydroponic Frame
 
 ***
 
-### Components
+### Items
+* Machine Case
+* Bulbs
+* Nozzles
+* Fertilizer
+* Paper Pulp
+* Shredded Plastic
+* Shredded Starch
+* Shredded Paper
+* Shredded Plant
+* Paper Waste
+* Bioplastic Waste
+* Bioplastic Rod
+* Bioplastic Sheet
+* Bioplastic Tissue Scaffold
+* Filament
 * Turbine
+* Syringes
+* Tissue Samples
+* Algae
+* Algae Bar
+* Biomass
+* Biochar
+* Circuits
+* Synthetic Products
 
 ***
 
